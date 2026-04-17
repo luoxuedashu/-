@@ -1,0 +1,14 @@
+{
+  "spider": "",
+  "wallpaper": "https://i.imgur.com/1cKjQzC.jpg",
+  "sites": [
+    {
+      "key": "mytest_source",
+      "name": "我的测试源",
+      "type": 3,
+      "api": "https://360zyzz.com/api.php/provide/vod/at/json",
+      "playUrl": "",
+      "categories": "电影,电视剧,综艺,动漫"
+    }
+  ]
+}
